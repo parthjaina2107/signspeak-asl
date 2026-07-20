@@ -31,8 +31,8 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/signspeak.git
-   cd signspeak
+   git clone https://github.com/vardaan03/signspeak-asl.git
+   cd signspeak-asl
    ```
 2. Install dependencies:
    ```bash
@@ -43,6 +43,11 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
    npm run dev
    ```
 4. Open the displayed `localhost` URL in your browser and allow camera permissions!
+
+## 👥 Contributors
+
+* **Vardaan** ([@vardaan03](https://github.com/vardaan03)) — Lead Developer
+* **Sanjeev** ([@SanjeevAryanUni](https://github.com/SanjeevAryanUni)) — Core Contributor
 
 ## 📜 Acknowledgements
 * Built drawing inspiration from Google's research on spatial and temporal recognition systems.
