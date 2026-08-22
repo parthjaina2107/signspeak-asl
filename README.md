@@ -46,7 +46,7 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
 
 ## 👥 Contributors
 
-* **Parth** ([@parthjaina2107](https://github.com/parthjaina2107)) — Lead Developer
+* **Parth Jain** ([@parthjaina2107](https://github.com/parthjaina2107)) — Core Contributor
 * **Sanjeev** ([@SanjeevAryanUni](https://github.com/SanjeevAryanUni)) — Core Contributor
 
 ## 📜 Acknowledgements
