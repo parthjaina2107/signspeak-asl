@@ -31,7 +31,7 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/vardaan03/signspeak-asl.git
+   git clone https://github.com/parthjaina2107/signspeak-asl.git
    cd signspeak-asl
    ```
 2. Install dependencies:
@@ -46,7 +46,7 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
 
 ## 👥 Contributors
 
-* **Vardaan** ([@vardaan03](https://github.com/vardaan03)) — Lead Developer
+* **Parth** ([@parthjaina2107](https://github.com/parthjaina2107)) — Lead Developer
 * **Sanjeev** ([@SanjeevAryanUni](https://github.com/SanjeevAryanUni)) — Core Contributor
 
 ## 📜 Acknowledgements
