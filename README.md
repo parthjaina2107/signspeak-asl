@@ -49,6 +49,7 @@ Provides infrastructure for tracking letters requiring gestures mapped over time
 * **Vardaan** ([@vardaan03](https://github.com/vardaan03)) — Lead Developer
 * **Parth Jaina** ([@parthjaina2107](https://github.com/parthjaina2107)) — Core Contributor
 * **Sanjeev** ([@SanjeevAryanUni](https://github.com/SanjeevAryanUni)) — Core Contributor
+* **Shubh** ([@shubhgarg1712](https://github.com/shubhgarg1712)) — Core Contributor
 
 ## 📜 Acknowledgements
 * Built drawing inspiration from Google's research on spatial and temporal recognition systems.
